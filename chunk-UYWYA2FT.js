@@ -1,0 +1,1 @@
+import{a}from"./chunk-JA6DIOMI.js";import"./chunk-OKLQIEQI.js";import"./chunk-WZWXCE2G.js";import"./chunk-G6QXGEIC.js";import"./chunk-WCSURXVH.js";export{a as CargaMasiva};
